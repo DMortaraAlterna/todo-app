@@ -1,6 +1,6 @@
 # Analisi tecnica: Todo App
 
-**Stato:** proposta in attesa di validazione.
+**Stato:** approvata dall'utente il 24 novembre 2026.
 
 ## Obiettivo e perimetro
 
@@ -95,4 +95,4 @@ paginazione.
 
 ## Validazione
 
-L'analisi deve essere approvata dall'utente prima di iniziare lo sviluppo.
+L'analisi è stata approvata dall'utente il 24 novembre 2026.
